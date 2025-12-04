@@ -1,0 +1,7 @@
+:#+:TITLE: Example GeoTIFF
+
+Contains a small (15MB), multispectral (9 band), multi-resolution (5 resolution) geoTIFF.
+
+Verify this by inspecting it with this browser tool: https://www.pozyx.io/free-tools/online-geotiff-viewer
+
+Copernicus Sentinel data
